@@ -1,5 +1,13 @@
 # Linux Unity Mouse Compatibility 1.0.0
 
+If you enjoy what you see here and would like to support me, you can use these links to donate to me: [Ko-fi](https://ko-fi.com/lnrwk), [Buy Me a Coffee](https://buymeacoffee.com/loonerwikif), or [PayPal](https://paypal.me/loonerwikisupport). Thank you for your consideration, and I do hope you enjoy what I did.
+
+<p align="center">
+  <img src="Wiki%20tan%20Money.webp" alt="Wiki-tan with money" width="256">
+</p>
+
+**Contact LoonerWiki:** [GitHub](https://github.com/LoonerWiki) · [X](https://x.com/loonerwiki) · [Bluesky](https://bsky.app/profile/loonerwiki.bsky.social) · [Telegram channel](https://t.me/loonerwiki) · Discord: `loonerwiki`
+
 This plugin works around missed clicks after moving Balloon Pump Simulator to another monitor on Linux. Start **Play Modded.sh**, keep **Fullscreen Window** selected and move the game to the display you want. Try clicking the **Options** gear and dragging the **Camera** slider. No calibration or primary-display change is needed.
 
 ## Verify the download
