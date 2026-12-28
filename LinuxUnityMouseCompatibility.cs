@@ -1,4 +1,5 @@
 using System;
+using System.Reflection;
 using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
@@ -22,6 +23,9 @@ public sealed class LinuxUnityMouseCompatibility : BaseUnityPlugin
         if (!Config.Bind("General", "Enabled", true,
             "Correct displaced mouse input in Fullscreen Window on Linux. Restart after changing.").Value)
             return;
+
+        var build = GetType().Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>();
+        if (build != null) Logger.LogInfo("Build: " + build.InformationalVersion);
 
         // InputSystem.onEvent is too late: FastMouse has already combined the
         // local motion and the displaced copy, keeping only the second position.
