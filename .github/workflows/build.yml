@@ -63,6 +63,7 @@ jobs:
       - name: Build the plugin ZIP and verify its SHA-512 checksum
         run: |
           bash LinuxUnityMouseCompatibility/build.sh --package "$GITHUB_RUN_NUMBER" "$GITHUB_WORKSPACE/dist"
+          unzip -p dist/*-Plugin.zip README.md | cmp - LinuxUnityMouseCompatibility/README.md
           {
             echo "### Build $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT)"
             echo "Commit: [\`$GITHUB_SHA\`]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA)"

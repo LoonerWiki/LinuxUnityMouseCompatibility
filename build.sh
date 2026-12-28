@@ -66,10 +66,10 @@ if [[ ${1:-} == --package ]]; then
         echo "Build already exists: $destination/$archive. Choose another build number." >&2
         exit 1
     fi
-    cp "$name/README.md" "$tmp/Linux Unity Mouse Compatibility.md"
+    cp "$name/README.md" "$name/Wiki tan Money.webp" "$tmp/"
     (
         cd "$tmp"
-        zip -q "$archive" "BepInEx/plugins/$name.dll" "Linux Unity Mouse Compatibility.md"
+        zip -q -MM "$archive" "BepInEx/plugins/$name.dll" README.md "Wiki tan Money.webp"
         unzip -t "$archive"
         sha512sum "$archive" > "$archive.sha512"
         sha512sum --check --strict "$archive.sha512"
